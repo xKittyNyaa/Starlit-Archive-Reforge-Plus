@@ -11,11 +11,24 @@
 ![Game version](https://img.shields.io/badge/game%20version-1.1.3-3f9c78)
 [![Requires Starlit Archive Modloader](https://img.shields.io/badge/requires-Starlit%20Archive%20Modloader-5b6fc4)](https://github.com/xKittyNyaa/Starlit-Archive-Modloader)
 
-[**Download**](https://github.com/xKittyNyaa/Starlit-Archive-Reforge-Plus/releases/latest) · [Features](#features) · [Installation](#installation) · [How to use it](#how-to-use-it) · [FAQ](#faq)
+[**Download**](https://github.com/xKittyNyaa/Starlit-Archive-Reforge-Plus/releases/latest) · [Versions](#versions) · [Features](#features) · [Installation](#installation) · [How to use it](#how-to-use-it) · [FAQ](#faq)
 
 <img src="docs/images/reforge-window.png" alt="The Reforge window with Reforge Plus: affix rerolls on the left, special effects and Destruction Protection on the right" width="760">
 
+<sub>Shown: the Protection version. Balanced looks the same without the Destruction Protection button.</sub>
+
 </div>
+
+## Versions
+
+Reforge Plus comes in two versions. **Pick one.** They aren't meant to be used together.
+
+| Version | Destruction Protection | Best for |
+| --- | :---: | --- |
+| **Balanced** (main version) | No | Keeping the game's normal risk when you attempt a special effect |
+| **Protection** | Yes | Being able to protect an item from destruction for 10 crystals |
+
+Everything else is the same. To switch, install the other version and it replaces the one you have.
 
 ## Features
 
@@ -25,7 +38,7 @@
 | **Reroll Range** of an affix | 1 crystal | Keeps the type and rolls a new value |
 | **Reroll special effect** | 1 crystal | Changes the selected effect to a different one |
 | **Reroll Range** of a special effect | 1 crystal | Keeps the effect and rolls a new value |
-| **Destruction Protection** | 10 crystals | Makes the next special effect attempt unable to destroy the item |
+| **Destruction Protection** (Protection version only) | 10 crystals | Makes the next special effect attempt unable to destroy the item |
 
 - **Reroll any affix.** All four can be rerolled, including the base affix, and you're no longer locked to one of them.
 - **Always your choice.** Every reroll shows the old and new result side by side. Keep the original or replace it.
@@ -48,7 +61,7 @@
     <td colspan="2" align="center"><img src="docs/images/protection.png" alt="Destruction Protection active, with the destruction chance at 0%" width="400"></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><b>Destruction Protection active</b></td>
+    <td colspan="2" align="center"><b>Destruction Protection active (Protection version only)</b></td>
   </tr>
 </table>
 
@@ -60,9 +73,9 @@
 ## Installation
 
 1. Install the [Starlit Archive Modloader](https://github.com/xKittyNyaa/Starlit-Archive-Modloader#installation).
-2. Download the Reforge Plus zip from the [latest release](https://github.com/xKittyNyaa/Starlit-Archive-Reforge-Plus/releases/latest). You don't need to extract it.
+2. Download **one** version from the [latest release](https://github.com/xKittyNyaa/Starlit-Archive-Reforge-Plus/releases/latest): **Balanced** or **Protection**. You don't need to extract it.
 3. Drop the zip onto the modloader window, or choose **Install mod**.
-4. Turn on **Reforge Plus**, then choose **Play with mods**.
+4. Turn on the mod, then choose **Play with mods**.
 
 If the game is already open, close it first. Mods load when the game starts.
 
@@ -83,7 +96,7 @@ Open **Equipment**, select a weapon or jewel that can be reforged, and open **Re
 2. Choose **Reroll special effect** or **Reroll Range**.
 3. Choose **Keep original** or **Replace**.
 
-**Destruction Protection**
+**Destruction Protection** (Protection version only)
 1. Choose **Destruction Protection** before you attempt a special effect. The button glows while it's active.
 2. Choose **Attempt special effect**. If it fails, you keep the item.
 
@@ -93,6 +106,12 @@ The success chance stays the same. One attempt uses up the protection, whether i
 > Crystals are spent when you reroll, even if you keep the original.
 
 ## FAQ
+
+<details>
+<summary><b>Can I switch between Balanced and Protection?</b></summary>
+
+Yes. Close the game, then install the other version. It replaces the one you have, and your items stay as they are. If you're switching to Balanced, use any active Destruction Protection first, because Balanced removes it without refunding the crystals.
+</details>
 
 <details>
 <summary><b>Can I reroll a Signature Ability or reroll into a Signature Ability?</b></summary>
