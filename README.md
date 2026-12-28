@@ -7,7 +7,7 @@
 **More control over reforging weapons and jewels in *Starlit Archive: Idle Collector*.**
 
 [![Version](https://img.shields.io/github/v/release/xKittyNyaa/Starlit-Archive-Reforge-Plus?label=version&color=c9963f)](https://github.com/xKittyNyaa/Starlit-Archive-Reforge-Plus/releases/latest)
-[![Total downloads](https://img.shields.io/github/downloads/xKittyNyaa/Starlit-Archive-Reforge-Plus/total?label=total%20downloads&color=8f7fd0&cacheSeconds=3600)](https://github.com/xKittyNyaa/Starlit-Archive-Reforge-Plus/releases)
+[![Total downloads](https://img.shields.io/github/downloads/xKittyNyaa/Starlit-Archive-Reforge-Plus/total?label=total%20downloads&color=8f7fd0&cacheSeconds=600)](https://github.com/xKittyNyaa/Starlit-Archive-Reforge-Plus/releases)
 ![Game version](https://img.shields.io/badge/game%20version-1.1.3-3f9c78)
 [![Requires Starlit Archive Modloader](https://img.shields.io/badge/requires-Starlit%20Archive%20Modloader-5b6fc4)](https://github.com/xKittyNyaa/Starlit-Archive-Modloader)
 
