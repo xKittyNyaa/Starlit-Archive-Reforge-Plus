@@ -95,7 +95,7 @@ The success chance stays the same. One attempt uses up the protection, whether i
 ## FAQ
 
 <details>
-<summary><b>Can I reroll a Signature Ability?</b></summary>
+<summary><b>Can I reroll a Signature Ability or reroll into a Signature Ability?</b></summary>
 
 Only its range. Signature Abilities belong to their character, so they can't be changed into another effect. Rerolls and special effect attempts can't add one either.
 </details>
