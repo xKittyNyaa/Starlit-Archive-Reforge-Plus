@@ -8,7 +8,7 @@
 
 [![Version](https://img.shields.io/github/v/release/xKittyNyaa/Starlit-Archive-Reforge-Plus?label=version&color=c9963f)](https://github.com/xKittyNyaa/Starlit-Archive-Reforge-Plus/releases/latest)
 [![Total downloads](https://img.shields.io/github/downloads/xKittyNyaa/Starlit-Archive-Reforge-Plus/total?label=total%20downloads&color=8f7fd0&cacheSeconds=600)](https://github.com/xKittyNyaa/Starlit-Archive-Reforge-Plus/releases)
-![Game version](https://img.shields.io/badge/game%20version-1.2.1-3f9c78)
+![Game version](https://img.shields.io/badge/game%20version-1.3.0-3f9c78)
 [![Requires Starlit Archive Modloader](https://img.shields.io/badge/requires-Starlit%20Archive%20Modloader-5b6fc4)](https://github.com/xKittyNyaa/Starlit-Archive-Modloader)
 
 [**Download**](https://github.com/xKittyNyaa/Starlit-Archive-Reforge-Plus/releases/latest) · [Versions](#versions) · [Features](#features) · [Installation](#installation) · [How to use it](#how-to-use-it) · [FAQ](#faq)
@@ -67,7 +67,7 @@ Everything else is the same. To switch, install the other version and it replace
 
 ## Requirements
 
-- [Starlit Archive: Idle Collector](https://store.steampowered.com/app/4433840/) on Steam, version 1.2.1
+- [Starlit Archive: Idle Collector](https://store.steampowered.com/app/4433840/) on Steam, version 1.3.0
 - [Starlit Archive Modloader](https://github.com/xKittyNyaa/Starlit-Archive-Modloader)
 
 ## Installation
@@ -140,7 +140,7 @@ Yes, unless another mod replaces the same equipment files. The modloader shows a
 <details>
 <summary><b>Will it work after a game update?</b></summary>
 
-It's made for game version 1.2.1. After a game update, turn it off until there's a version of the mod for the new game version.
+It's made for game version 1.3.0. After a game update, turn it off until there's a version of the mod for the new game version.
 </details>
 
 ## Help and feedback
